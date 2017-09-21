@@ -1,3 +1,4 @@
 * [[Introduction|Home]]
 * [[Configuration|Configuration]]
-  * [[Hardware and OS|Hardware and OS]]
+  * [[Hardware Configuration|Hardware Configuration]]
+  * [[OS Configuration|OS Configuration]]
