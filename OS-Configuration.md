@@ -1,14 +1,14 @@
-## OS Installation
+# OS Installation
 I'm using Ubuntu 16.04 LTS Server for compatability with most tools available. Other flavors of Linux can be used, but I'll be writing this guide with Ubuntu 16.04 in mind.
 
-## NIC Configuration
-### Management Interface
+# NIC Configuration
+## Management Interface
 Configure your management interface as you would any other server. Either leverage DHCP or static addresses, whichever your network calls for.
 
-### Monitoring Port
+## Monitoring Port
 Now we'll configure the other port to monitor traffic from.
 
-#### What device?
+### What device?
 Find the name of the device that you'll be monitoring from. In this example, we're concerned with enp8s0 (YAY SYSTEMD NAMING).
 
 `root@grIDS:~# ip a`
@@ -26,29 +26,29 @@ Find the name of the device that you'll be monitoring from. In this example, we'
        valid_lft forever preferred_lft forever
 ```
 
-#### Disable multicast
+### Disable multicast
 ```
-ip link set enp8s0 multicast off
+root@grIDS:~# ip link set enp8s0 multicast off
 ```
 
-#### Enable promiscuous mode
+### Enable promiscuous mode
 ```
 root@grIDS:~# ip link set enp8s0 promisc on
 ```
 
-#### Turn on the link
+### Turn on the link
 ```
 root@grIDS:~# ip link set enp8s0 up
 ```
 
-#### Validate traffic
+### Validate traffic
 Validating traffic is difficult if you're not aware of what might be passing through the network. The best approach I've found to ensure you're not only seeing broadcast traffic is to use tcpdump to check that you're seeing common network traffic like HTTP/DNS/etc. Try navigating to a site that uses only HTTP (`ragu.com` is an option).
 
 ```
 root@grIDS:~# tcpdump -i $INTERFACE port 80
 ```
 
-#### Promisc on boot
+### Promisc on boot
 Now that the configuration has been validated, save these settings to `/etc/network/interfaces` where `$INTERFACE` is the name of the interface you configured earlier:
 
 ```
