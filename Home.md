@@ -3,3 +3,6 @@ This my network monitoring solution and tools that go along with it. This setup 
 The goal for this project is to help people combine multiple open-source tools to have a useful network monitoring solution. Within this project, I'll also include custom scripts that help make this system even more useful.
 
 Feedback, corrections, and suggestions are welcomed and appreciated. Reach out to me on [Twitter](https://www.twitter.com/0xgradius) or here on Github as an [Issue](https://github.com/gradiuscypher/grIDS/issues).
+
+## Getting Started
+To get started, check out the [[Configuration|Configuration]] section and its subsections.
