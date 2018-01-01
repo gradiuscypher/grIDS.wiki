@@ -8,4 +8,4 @@ Feedback, corrections, and suggestions are welcomed and appreciated. Reach out t
 To get started with configuring everything from scratch, check out the [[Manual Configuration|Configuration]] section and its subsections.
 
 ## Getting Started - Docker Deployment
-To get started with deploying the NSM stack via Docker, check out the [[Docker Deployment|Docker Deployment]] section and its subsections.
+To get started with deploying the NSM stack via Docker, check out the [[Docker Configuration|Docker Configuration]] section and its subsections.
