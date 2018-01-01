@@ -7,3 +7,4 @@ The NSM stack can also be deployed via Docker. After a bit of host pre-configura
 * [[Elasticsearch/Kibana Container|Elasticsearch/Kibana Container]]
 * [[Logstash Container|Logstash Container]]
 * [[Suricata Container|Suricata Container]]
+* [[Finalization - Docker|Finalization - Docker]]
