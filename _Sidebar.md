@@ -1,5 +1,5 @@
 * [[Introduction|Home]]
-* [[Configuration|Configuration]]
+* [[Manual Configuration|Configuration]]
   * [[Hardware Configuration|Hardware Configuration]]
   * [[OS Configuration|OS Configuration]]
   * [[Elastic Stack|Elastic Stack]]
