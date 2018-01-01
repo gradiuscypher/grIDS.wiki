@@ -9,3 +9,6 @@
 * [[Docker Configuration|Docker Configuration]]
   * [[Hardware Configuration|Hardware Configuration]]
   * [[OS Configuration - Docker|OS Configuration - Docker]]
+  * [[Elasticsearch/Kibana Container|Elasticsearch/Kibana Container]]
+  * [[Logstash Container|Logstash Container]]
+  * [[Suricata Container|Suricata Container]]
