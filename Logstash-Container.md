@@ -18,7 +18,7 @@ The [Logstash configuration](https://github.com/gradiuscypher/grIDS/blob/master/
 
 ## Download the Elastic Logstash images
 ```
-docker pull docker.elastic.co/logstash/logstash:6.1.1
+docker pull docker.elastic.co/logstash/logstash:6.4.1
 ```
 
 ## Build the Logstash Container
